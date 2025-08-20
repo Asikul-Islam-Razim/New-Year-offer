@@ -1,0 +1,48 @@
+.head {
+  background-image: linear-gradient(180deg, #070211a1 0%, rgba(7, 2, 17, 0.315) 100%),
+    url(images/Banner\ Image.png);
+  width: 1320px;
+  height: 600px;
+  border-radius: 16px;
+  margin: 50px 140px 10px 140px;
+  /* box-shadow: rgba(7, 2, 17, 1) rgba(7, 2, 17, 0) ; */
+}
+.header-1 {
+  color: #ffffff;
+  font-size: 32px;
+  margin-bottom: 16px;
+}
+.header-2 {
+  color: #ffffff;
+  font-size: 72px;
+  margin-top: 16px;
+}
+.header {
+  padding: 177px 344px;
+  height: 246px;
+  width: 632px;
+}
+.text-center {
+  text-align: center;
+}
+.holiday-part {
+  background-image: url(images/New\ Year\ Photo.png);
+  height: 500px;
+  width: 802px;
+  background-repeat: no-repeat;
+  margin: 120px 399px;
+  margin-top: 48px;
+}
+.discount {
+
+  color: #ff0000;
+  font-size: 88px;
+}
+.holiday {
+  margin: 10px;
+  font-size: 20px;
+  color: #ff0000;
+}
+.holi {
+  font-size: 48px;
+}
