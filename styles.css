@@ -1,5 +1,9 @@
 .head {
-  background-image: linear-gradient(180deg, #070211a1 0%, rgba(7, 2, 17, 0.315) 100%),
+  background-image: linear-gradient(
+      180deg,
+      #070211a1 0%,
+      rgba(7, 2, 17, 0.315) 100%
+    ),
     url(images/Banner\ Image.png);
   width: 1320px;
   height: 600px;
@@ -34,7 +38,6 @@
   margin-top: 48px;
 }
 .discount {
-
   color: #ff0000;
   font-size: 88px;
 }
@@ -45,4 +48,91 @@
 }
 .holi {
   font-size: 48px;
+}
+.party {
+  background-image: linear-gradient(
+      180deg,
+      #07021170 0%,
+      rgba(7, 2, 17, 0.815) 100%
+    ),
+    url(images/Vectorrr.png);
+  height: 600px;
+  width: 1300px;
+  margin: 120px 140px;
+  display: flex;
+
+}
+.midnight{
+  font-size: 100px ;
+}
+.nighty{
+  padding: 100px ;
+  color: #ffffff;
+  
+}
+.night{
+  font-size: 15px ;
+  color: #FFFFFF;
+}
+.JOIN{
+  color: #FFFFFF;
+  font-size: 15px;
+}
+.group-70{
+  padding: 50px;
+}
+.schedule{
+   background-image: linear-gradient(
+      180deg,
+      hwb(342 20% 39% / 0.344) 0%,
+      rgba(250, 250, 250, 0.244) 100%
+    );
+    height: 482px;
+    width: 1320px;
+    margin: 120px 140px ;
+}
+.place{
+  font-size: 32px;
+  padding: 100px 300px ;
+  margin-bottom: 30px;
+}
+.btn{
+  background-color: red;
+  border-radius: 8px;
+  width: 150px ;
+  height: 50px;
+  color: white;
+  border: none;
+  margin: 00px 570px 90px 576px ;
+}
+.span{
+  color: red;
+}
+
+.offer{
+  display: flex;
+  /* justify-content: space-between; */
+  justify-content: space-around;
+}
+.soon{
+  width: 1300px ;
+  height: 450px;
+  margin: 110px 120px;
+
+}
+
+.img{
+  border: #ff0000;
+  padding: 50px 500px 150px 515px;
+}
+
+.best{
+  font-size: 20px;
+  color: red;
+}
+.come{
+  font-size: 40px;
+}
+.para{
+  margin: 100px 120px 224px 140px;
 }
